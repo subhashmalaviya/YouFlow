@@ -11,7 +11,6 @@
   <p>
     <a href="https://github.com/subhashmalaviya/YouFlow/releases"><b>Download APK</b></a> ·
     <a href="#features"><b>Features</b></a> ·
-    <a href="#support--donations"><b>Support</b></a> ·
     <a href="#license--attribution"><b>License</b></a>
   </p>
 </div>
@@ -55,35 +54,6 @@ Switch between Guest Mode and Account Mode anytime with one tap.
 
 ---
 
-## Screenshots
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center"><b>Home Feed</b><br><img src="Assets/Home.jpeg" width="240"></td>
-      <td align="center"><b>Video Player</b><br><img src="Assets/VideoPlayer.jpeg" width="240"></td>
-      <td align="center"><b>Shorts</b><br><img src="Assets/Shorts.jpeg" width="240"></td>
-    </tr>
-  </table>
-  <details>
-    <summary><b>More screenshots</b></summary>
-    <table>
-      <tr>
-        <td align="center"><b>Subscriptions</b><br><img src="Assets/Subscriptions.jpeg" width="240"></td>
-        <td align="center"><b>Channel View</b><br><img src="Assets/Channel.jpeg" width="240"></td>
-        <td align="center"><b>Playlist</b><br><img src="Assets/Playlist.jpeg" width="240"></td>
-      </tr>
-      <tr>
-        <td align="center"><b>Music Hub</b><br><img src="Assets/Music.jpeg" width="240"></td>
-        <td align="center"><b>Music Player</b><br><img src="Assets/MusicPlayer.jpeg" width="240"></td>
-        <td align="center"><b>Lyrics</b><br><img src="Assets/Lyrics.jpeg" width="240"></td>
-      </tr>
-    </table>
-  </details>
-</div>
-
----
-
 ## Download & Requirements
 
 **Minimum requirement:** Android 8.0+
@@ -124,26 +94,8 @@ apksigner verify --print-certs youflow-arm64.apk
 
 ---
 
-<a id="support--donations"></a>
-## Support & Donations
-
-Every late night, every bug fix, and every quiet improvement behind **YouFlow** comes from pure love for building something clean, fast, and free from noise.
-
-If YouFlow brings even a little joy, peace, or ease into your day, even the smallest gesture means more than words can say. Thank you from the bottom of my heart for believing in independent creation.
-
-<div align="center">
-  <img src="app/src/main/res/drawable/support_upi_qr.jpg" alt="Support via UPI - svrmalaviya@oksbi" width="280">
-  <br>
-  <b>S.v.r Malaviya</b><br>
-  <code>UPI ID: svrmalaviya@oksbi</code><br>
-  <sub>Scan with Google Pay, PhonePe, Paytm, or any UPI app</sub>
-</div>
-
----
-
 ## License & Attribution
 
 **YouFlow** is distributed under the **GNU General Public License v3.0 (GPLv3)** — see [License](License) for full terms.
 
-- YouFlow is a modified build maintained by **Subhash Malaviya**, based on [Flow](https://github.com/Flow-Tube/Flow) (**Copyright © 2025-2026 A-EDev**) and its open-source dependencies (NewPipeExtractor, PipePipe, Metrolist, LibreTube, ExoPlayer / Media3, Jetpack Compose, and Material Design 3).
-- Original copyright notices remain intact in source files as required by GPLv3.
+
